@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { FaAndroid, FaWhatsapp } from "react-icons/fa";
 import { IoLogoWhatsapp, IoMdLock } from "react-icons/io";
 import { MdAlternateEmail } from "react-icons/md";

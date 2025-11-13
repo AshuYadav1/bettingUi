@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { FaGithub, FaMedium, FaPinterest, FaTwitch } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
@@ -28,8 +27,8 @@ const Footer = () => {
         <div className="max-w-6xl mx-auto flex flex-col lg:flex-row gap-10 justify-between text-white">
           {/* Logo & Disclaimer */}
           <div className="flex-1 min-w-[250px]">
-            <Image
-              src={"/LOGO.png"}
+            <img
+              src="/Logo1.png"
               alt="banner"
               width={160}
               height={40}
